@@ -10,12 +10,6 @@
 
 
 
-
-![20190607_131908](https://user-images.githubusercontent.com/37023311/59123785-bbaf2d00-8966-11e9-9468-e39abd7e9e1d.jpg)
-
-
-
-
 ![20190607_004505](https://user-images.githubusercontent.com/37023311/59123771-b94cd300-8966-11e9-9935-185a5271ba7f.jpg)
 ![20190607_004824](https://user-images.githubusercontent.com/37023311/59123773-b94cd300-8966-11e9-87b0-910b810d2ab6.jpg)
 ![20190607_005317](https://user-images.githubusercontent.com/37023311/59123774-b9e56980-8966-11e9-997d-3d205bcb2753.jpg)
@@ -24,5 +18,10 @@
 ![20190607_125920](https://user-images.githubusercontent.com/37023311/59123778-ba7e0000-8966-11e9-8556-a9b90f8a4e44.jpg)
 ![20190607_131047](https://user-images.githubusercontent.com/37023311/59123779-bb169680-8966-11e9-89d0-a0a6ece9fdde.jpg)
 ![20190607_131444](https://user-images.githubusercontent.com/37023311/59123781-bb169680-8966-11e9-819c-4a648560ab01.jpg)
+
+
+
+![20190607_131908](https://user-images.githubusercontent.com/37023311/59123785-bbaf2d00-8966-11e9-9468-e39abd7e9e1d.jpg)
+
 
 ![20190607_131831](https://user-images.githubusercontent.com/37023311/59123782-bb169680-8966-11e9-8fd5-5d2f501b0bf7.jpg)
