@@ -44,6 +44,7 @@ If you don't hear any effect, reboot the Midistik and double check you are
 
 ### Code example
 
+```c
 void loop() {
 
     // cycle MIDI cc values, eg 71-74, 
@@ -62,7 +63,7 @@ void loop() {
     delay(analogReadScaled());                                
   }
 }
-
+```
 
 --------------------
 
