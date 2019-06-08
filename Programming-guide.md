@@ -9,32 +9,26 @@ You should be somewhat familiar with Arduino IDE and programming with it to chan
 
 ### Prepare your computer with Arduino IDE and the audio-bootloader
 1. Follow the guide from 8BitMixtape wiki:
-
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration
 
 2. Download a base patch
 
 Download a patch from this github repository:
-
 https://github.com/funi-fi/midistik/tree/master/Code/Midistik_03_Volca_Sample_Alpha
 
 3. Prepare the patch for your MIDI device
-
-Decide what MIDI CC data you want to send and on which MIDI channel. These changes you must edit in the code. See you MIDI devices "MIDI implementation chart" for details. The lines in the code are marked, exemple below:
+Decide what MIDI CC data you want to send and on which MIDI channel. These changes you must edit in the code. See you MIDI devices "MIDI implementation chart" for details. The lines in the code are marked, exemple below.
 
 4. Test the audio from your computer
-
 When 8BitMixtape library is added and the board is selected in the Arduino IDE menu, uploading the patch should sound as fax or modem like noise from your computer. 
 
 5. Upload the patch to Midistik
 Plug in stereo audio cable between the computer and the Midistik audio socket, adjust the volume to max or almost max (depends bit on your sound card), boot your Midistik, watch the program LED blink and within 5 seconds, upload the code (as sound). You see rapid program LED blinking when the code is being uploaded.
 
 6. Test the patch
-
 Plug the Midistik in your MIDI device and check if the CC parameters you chose are randomised.The frequency of randomisation can be tweaked from the potentiometer, direcly controlling the pause between new MIDI data is sent.
 
 7. Troubleshooting
-
 If you don't hear any effect, reboot the Midistik and double check you are 
  - sending on theright MIDI channel
  - your MIDI device is enabled for CC data from external devices
