@@ -9,7 +9,7 @@ https://github.com/funi-fi/midistik
 https://github.com/funi-fi/midistik/wiki/Soldering-guide
 
 ### Programming guide
-https://github.com/funi-fi/ciivii/wiki/Programming-guide
+https://github.com/funi-fi/midistik/wiki/Programming-guide
 
 ### Problems? Add them here, click "New Issue"
 https://github.com/funi-fi/midistik/issues
