@@ -1,5 +1,5 @@
-### Funifi Midistik uses audio-bootloader known from eg 8BitMixtape
-The microcontroller in the Midistik is the popular Attiny85 in surface mouned package. The chip is preprogrammed with the audiobootloader firmware, but there is no patch running in the current kit version. It is good practice to learn the easy steps for uploading new patch via the audio socket. 
+### Funifi Midistik uses audio-bootloader known from 8BitMixtape
+The microcontroller in the Midistik is the popular Attiny85 in surface mouned package. The chip is preprogrammed with the audiobootloader firmware, but there is no patch running in the current kit version. It is a good practice to learn the easy steps for uploading new patch via the audio socket. 
 
 ### Upload new patch without Arduino IDE
 Coming Soon, for now learn using Arduino IDE, it is the only way to make Midistik control whatever MIDI data you want. 
