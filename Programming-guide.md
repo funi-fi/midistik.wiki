@@ -7,7 +7,7 @@ Coming Soon, for now learn using Arduino IDE, it is the only way to make Midisti
 ### Funifi CiiVii uses Arduino IDE for programming
 You should be somewhat familiar with Arduino IDE and programming with it to change or develop the code on your FuniFi CiiVii controller. If you are new to this, please learn the basics first from Arduino website and from the Digispark Wiki links below
 
-### Prepare your computer with Arduino IDE and 8BitMixtape library
+### Prepare your computer with Arduino IDE and the audio-bootloader
 1. Follow the guide from 8BitMixtape wiki:
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration
