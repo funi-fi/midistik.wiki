@@ -15,6 +15,7 @@ https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration
 2. Download a base patch
 
 Download a patch from this github repository:
+
 https://github.com/funi-fi/midistik/tree/master/Code/Midistik_03_Volca_Sample_Alpha
 
 3. Prepare the patch for your MIDI device
