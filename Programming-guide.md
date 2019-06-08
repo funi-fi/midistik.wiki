@@ -27,7 +27,7 @@ Plug in stereo audio cable between the computer and the Midistik audio socket, a
 6. Test the patch<br>
 Plug the Midistik in your MIDI device and check if the CC parameters you chose are randomised.The frequency of randomisation can be tweaked from the potentiometer, direcly controlling the pause between new MIDI data is sent.
 
-7. Troubleshooting<br>
+### Troubleshooting
 If you don't hear any effect, reboot the Midistik and double check you are<br>
  - sending on theright MIDI channel
  - your MIDI device is enabled for CC data from external devices
