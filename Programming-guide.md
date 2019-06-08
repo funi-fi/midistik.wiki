@@ -42,6 +42,27 @@ If you don't hear any effect, reboot the Midistik and double check you are
 
 --------------------
 
+### Code example
+
+'''c
+
+void loop()
+{
+
+    // cycle MIDI cc values, eg 71-74, 
+    for (uint8_t midiCC = 74; midiCC < 75; midiCC ++) { 
+    //midiClock();                                              // Sends MIDI Clock, comment out if using internal tempo from Volca
+    midiMsg(0xB0, midiCC, random(0, 127));                    // Randomise midi CC 43-45 on Channel 1 (0xB0)
+    blinke();                                                 // Blink LED indicator
+    delay(analogReadScaled());                                // Loop speed from pot
+  }
+
+}
+
+'''
+
+--------------------
+
 ### Resources
 
 Arduino website:
