@@ -28,7 +28,7 @@ Plug in stereo audio cable between the computer and the Midistik audio socket, a
 Plug the Midistik in your MIDI device and check if the CC parameters you chose are randomised.The frequency of randomisation can be tweaked from the potentiometer, direcly controlling the pause between new MIDI data is sent.
 
 7. Troubleshooting<br>
-If you don't hear any effect, reboot the Midistik and double check you are 
+If you don't hear any effect, reboot the Midistik and double check you are<br>
  - sending on theright MIDI channel
  - your MIDI device is enabled for CC data from external devices
  - you edited the code correctly, matching the MIDI CC speification of your MIDI device
@@ -62,12 +62,10 @@ void loop() {
 
 ### Resources
 
-Arduino website:
-
+Arduino website:<br>
 https://www.arduino.cc/
 
-Great MIDI introduction, my inspiration for this product
-
+Great MIDI introduction, my inspiration for this product<br>
 https://learn.sparkfun.com/tutorials/midi-tutorial/all
 
 
