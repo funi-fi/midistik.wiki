@@ -48,10 +48,18 @@ void loop() {
 
     // cycle MIDI cc values, eg 71-74, 
     for (uint8_t midiCC = 74; midiCC < 75; midiCC ++) { 
-    //midiClock();                                              // Sends MIDI Clock, comment out if using internal tempo from Volca
-    midiMsg(0xB0, midiCC, random(0, 127));                    // Randomise midi CC 43-45 on Channel 1 (0xB0)
-    blinke();                                                 // Blink LED indicator
-    delay(analogReadScaled());                                // Loop speed from pot
+    
+    // Optional, send MIDI Clock, commented out for using internal tempo from the MIDI device
+    // midiClock();  
+
+    // Randomise midi CC 43-45 on Channel 1 (0xB0)
+    midiMsg(0xB0, midiCC, random(0, 127));       
+
+    // Blink LED indicator everytime MIDI message has been sent
+    blinke();                                                 
+
+    // Short pause, the potentiometer defines the frequency of MIDI messages
+    delay(analogReadScaled());                                
   }
 }
 
