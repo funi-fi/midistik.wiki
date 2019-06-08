@@ -44,10 +44,7 @@ If you don't hear any effect, reboot the Midistik and double check you are
 
 ### Code example
 
-'''c
-
-void loop()
-{
+void loop() {
 
     // cycle MIDI cc values, eg 71-74, 
     for (uint8_t midiCC = 74; midiCC < 75; midiCC ++) { 
@@ -56,10 +53,8 @@ void loop()
     blinke();                                                 // Blink LED indicator
     delay(analogReadScaled());                                // Loop speed from pot
   }
-
 }
 
-'''
 
 --------------------
 
